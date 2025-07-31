@@ -1,6 +1,8 @@
 # Simple Python Application to demonstrate Ingress in Kubernetes
 
 from flask import Flask
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 @app.route('/')
